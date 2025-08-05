@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 mx-auto">
+        <h1>About Employee Management</h1>
+        
+        <div class="card mt-4">
+            <div class="card-body">
+                <h5>What is this?</h5>
+                <p>A simple web application to manage employee information.</p>
+                
+                <h5>Features:</h5>
+                <ul>
+                    <li>Add new employees</li>
+                    <li>View all employees</li>
+                    <li>Edit employee information</li>
+                    <li>Delete employees</li>
+                    <li>Search employees</li>
+                </ul>
+
+                <h5>Technology:</h5>
+                <ul>
+                    <li>Python Flask</li>
+                    <li>MongoDB</li>
+                    <li>Bootstrap</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="text-center mt-4">
+            <a href="{{ url_for('add_employee') }}" class="btn btn-primary">Add Your First Employee</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
